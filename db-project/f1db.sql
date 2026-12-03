@@ -68,6 +68,7 @@ VALUES
 (9, 'Japan'),
 (10, 'Canada'),
 (11, 'Monaco');
+
 INSERT INTO teams (team_id, team_name, country_id)
 VALUES
 (1, 'McLaren', 1),
@@ -81,6 +82,7 @@ VALUES
 (9, 'Audi', 2),
 (10, 'Alpine', 6),
 (11, 'Cadillac', 5);
+
 INSERT INTO drivers
 (driver_id, full_name, driver_number, team_id)
 VALUES
@@ -106,6 +108,7 @@ VALUES
 (20, 'Franco Colapinto', 43, 10),
 (21, 'Sergio Perez', 11, 11),
 (22, 'Valtteri Bottas', 77, 11);
+
 INSERT INTO circuits
 (circuit_id, circuit_name, country_id)
 VALUES
@@ -115,6 +118,7 @@ VALUES
 (4, 'Miami International Autodrome', 5),
 (5, 'Circuit Gilles-Villeneuve', 10),
 (6, 'Circuit de Monaco', 11);
+
 INSERT INTO races
 (race_id, race_name, race_date, round_number, circuit_id)
 VALUES
@@ -124,6 +128,7 @@ VALUES
 (4, 'Miami Grand Prix', '2026-05-03', 4, 4),
 (5, 'Canadian Grand Prix', '2026-05-24', 5, 5),
 (6, 'Monaco Grand Prix', '2026-06-07', 6, 6);
+
 INSERT INTO results
 (result_id, race_id, driver_id, finish_position, race_points, finish_status)
 VALUES
@@ -259,6 +264,7 @@ VALUES
 (130, 6, 16, NULL, 0, 'DNF'),
 (131, 6, 22, NULL, 0, 'DNF'),
 (132, 6, 5, NULL, 0, 'DNF');
+
 INSERT INTO standings
 (standing_id, driver_id, total_points, race_wins, championship_position)
 VALUES
