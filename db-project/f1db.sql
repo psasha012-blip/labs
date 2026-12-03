@@ -1,4 +1,4 @@
-CREATE TYPE finish_status_type AS ENUM ('Finished', 'DNF', 'DNS', 'DSQ'); -- статусы финиша через енам
+CREATE TYPE finish_status_type AS ENUM ('Finished', 'DNF', 'DNS', 'DSQ'); -- статусы через енам: финишировал, сход, не стартовал, дисквалификация
 
 CREATE TABLE countries (  
   country_id INT PRIMARY KEY,
