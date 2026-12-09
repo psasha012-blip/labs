@@ -295,8 +295,10 @@ VALUES
 SELECT d.full_name, s.race_wins 
 FROM standings s
 JOIN drivers d ON s.driver_id = d.driver_id
-ORDER BY s.race_wins DESC
-LIMIT 1;
+WHERE s.race_wins = (
+  SELECT MAX(race_wins)
+  FROM standings
+);
 -- Посчитать количество команд у каждой страны
 SELECT c.country_name, COUNT(t.team_id) AS team_count 
 FROM countries c
