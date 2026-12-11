@@ -34,8 +34,7 @@ SELECT * FROM order_history WHERE product_id = 1;
 BEGIN;
 INSERT INTO order_history (product_id, quantity_changed) VALUES (2, -100);
 UPDATE products 
-SET quantity = quantity - 100 
-WHERE product_id = 2;
+SET quantity = quantity - 100 WHERE product_id = 2;
 ROLLBACK;
 SELECT * FROM products;
 SELECT * FROM order_history;
@@ -43,8 +42,7 @@ SELECT * FROM order_history;
 --Ручной откат
 BEGIN;
 UPDATE products 
-SET quantity = quantity - 2 
-WHERE product_id = 1;
+SET quantity = quantity - 2 WHERE product_id = 1;
 ROLLBACK;
 SELECT * FROM products WHERE product_id = 1;
 
@@ -52,14 +50,11 @@ SELECT * FROM products WHERE product_id = 1;
 BEGIN ISOLATION LEVEL READ COMMITTED;
 --1 сессия
 UPDATE products 
-SET quantity = quantity - 10 
-WHERE product_id = 2;
-
+SET quantity = quantity - 10 WHERE product_id = 2;
 COMMIT;
 
 --2 сессия
 BEGIN ISOLATION LEVEL READ COMMITTED;
 SELECT * FROM products WHERE product_id = 2;
-
 SELECT * FROM products WHERE product_id = 2;
 COMMIT;
